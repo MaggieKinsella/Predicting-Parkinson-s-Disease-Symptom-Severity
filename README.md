@@ -125,12 +125,11 @@ These results suggest that predicting symptom severity for previously unseen pat
 - Explore feature selection and alternative dimensionality-reduction methods.
 - Report uncertainty and patient-level performance distributions.
 - Validate findings on an independent dataset collected from different patients or sites.
-- Review and reconcile all narrative result descriptions with the final generated metric tables before publication.
 
 ## Repository Structure
 
 ```text
-Parkinsons_Symptom_Severity/
+Parkinsons_Disease_Symptom_Severity/
 ├── Predicting Parkinson's Disease Symptom Severity.ipynb
 ├── README.md
 ├── requirements.txt
@@ -142,8 +141,8 @@ Parkinsons_Symptom_Severity/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-folder>
+git clone [https://github.com/MaggieKinsella/Parkinsons-Disease-Symptom-Severity.git](https://github.com/MaggieKinsella/Parkinsons-Disease-Symptom-Severity.git)
+cd Parkinsons-Disease-Symptom-Severity
 ```
 
 ### 2. Install the dependencies
@@ -158,7 +157,7 @@ python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open `Predicting Parkinson's Disease Symptom Severity.ipynb` and run the cells in order. The notebook fetches the dataset from UCI using `ucimlrepo`, so an internet connection is required for the data-retrieval cell.
+Open `Parkinsons Disease Symptom Severity.ipynb` and run the cells in order. The notebook fetches the dataset from UCI using `ucimlrepo`, so an internet connection is required for the data-retrieval cell.
 
 **Runtime note:** The notebook repeats hyperparameter tuning across 10 seeds and two PCA configurations. This can take a considerable amount of time. The notebook also saves `results_df.csv` and `artifacts.joblib` when the repeated experiment finishes; these are generated outputs, not required source files.
 
