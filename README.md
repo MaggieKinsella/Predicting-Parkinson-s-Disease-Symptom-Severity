@@ -129,8 +129,8 @@ These results suggest that predicting symptom severity for previously unseen pat
 ## Repository Structure
 
 ```text
-Parkinsons_Disease_Symptom_Severity/
-├── Predicting Parkinson's Disease Symptom Severity.ipynb
+Predicting-Parkinson-s-Disease-Symptom-Severity/
+├── Parkinsons Disease Symptom Severity.ipynb
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -141,8 +141,8 @@ Parkinsons_Disease_Symptom_Severity/
 ### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/MaggieKinsella/Parkinsons-Disease-Symptom-Severity.git](https://github.com/MaggieKinsella/Parkinsons-Disease-Symptom-Severity.git)
-cd Parkinsons-Disease-Symptom-Severity
+git clone https://github.com/MaggieKinsella/Predicting-Parkinson-s-Disease-Symptom-Severity.git
+cd Predicting-Parkinson-s-Disease-Symptom-Severity
 ```
 
 ### 2. Install the dependencies
