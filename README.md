@@ -99,9 +99,10 @@ The saved notebook output reports these **average test metrics across 10 replica
 
 ### Key Visualizations
 
-![PCA vs non-PCA RMSE comparison](figures/pca_vs_no_pca_rmse.png)
+**SVR Without PCA - Actual vs Predicted**
+![Actual vs predicted symptom severity for SVR without PCA](figures/actual%20vs%20predicted.png)
 
-*For all exploratory, residual, and permutation-importance plots, see the [full figures gallery](figures/).*
+*For all exploratory, residual, and permutation-importance plots, see the [full figures gallery](https://github.com/MaggieKinsella/Predicting-Parkinson-s-Disease-Symptom-Severity/blob/main/figures).*
 
 ### Interpretation
 
