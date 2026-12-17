@@ -137,10 +137,15 @@ These results suggest that predicting symptom severity for previously unseen pat
 
 ```text
 Predicting-Parkinson-s-Disease-Symptom-Severity/
+├── figures/
+│   ├── actual vs predicted.png
+│   ├── corr matrix heatmap.png
+│   ├── target variable distribution.png
+│   └── testing RMSE .png
+├── .gitignore
 ├── Parkinsons Disease Symptom Severity.ipynb
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ## How to Run
