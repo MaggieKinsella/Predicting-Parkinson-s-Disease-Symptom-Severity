@@ -97,6 +97,12 @@ The saved notebook output reports these **average test metrics across 10 replica
 | Random Forest | Yes | 11.4527 | 45.0360 | -0.4422 |
 | Random Forest | No | 12.2058 | 45.1701 | -0.6849 |
 
+### Key Visualizations
+
+![PCA vs non-PCA RMSE comparison](figures/pca_vs_no_pca_rmse.png)
+
+*For all exploratory, residual, and permutation-importance plots, see the [full figures gallery](figures/).*
+
 ### Interpretation
 
 - **SVR without PCA** achieved the lowest average test RMSE (10.4803) and lowest average test MAPE (39.8984%) among the four machine-learning models.
